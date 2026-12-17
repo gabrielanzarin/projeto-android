@@ -67,7 +67,7 @@ header > nav > a:hover {
 }
 
 main {
-    min-width: 300px;
+    min-width: 200px;
     max-width: 1000px;
     margin: auto;
     margin-bottom: 0px;
@@ -110,11 +110,6 @@ main > article > p > strong  {
 }
 
 main > article > picture > img {
-    display: block;
-    margin: auto;
-}
-
-main > article > img {
     display: block;
     margin: auto;
 }
